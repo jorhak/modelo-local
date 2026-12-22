@@ -1,0 +1,41 @@
+# Directorios locales de Terraform
+**/.terraform/*
+
+# Ficheros de estado (.tfstate)
+*.tfstate
+*.tfstate.*
+
+# Logs de errores de Terraform
+crash.log
+crash.*.log
+
+# Ficheros de variables (pueden contener datos sensibles)
+*.tfvars
+*.tfvars.json
+
+# Ficheros de sobreescritura (override)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ficheros de configuración de CLI de Terraform
+.terraformrc
+terraform.rc
+
+# Planes guardados de Terraform
+*.tfplan
+*.tfapply
+*.tfdestroy
+
+# Llaves privadas generadas localmente
+*.pem
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
