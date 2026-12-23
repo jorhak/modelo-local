@@ -187,7 +187,7 @@ aws service-quotas list-requested-service-quota-change-history \
 Con esto vamos a saber a cuasa porque no podemos aprovisionar nuestra infraestructura
 ```bash
 aws cloudtrail lookup-events \
-      --region us-east-2 \
+      --region us-east-1 \
       --lookup-attributes AttributeKey=EventName,AttributeValue=RunInstances \
       --max-results 5 \
       --query 'Events[].CloudTrailEvent' \

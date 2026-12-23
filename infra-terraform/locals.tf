@@ -1,10 +1,15 @@
-data "aws_ami" "amazon_linux_2" {
+data "aws_ami" "deep_learning_ubuntu" {
   most_recent = true
   owners      = ["amazon"]
 
   filter {
     name   = "name"
-    values = ["amzn2-ami-hvm-*-x86_64-gp2"]
+    values = ["Deep Learning Base OSS Nvidia Driver GPU AMI (Ubuntu 24.04) *"]
+  }
+
+  filter {
+    name   = "architecture"
+    values = ["x86_64"]
   }
 
   filter {
@@ -14,5 +19,5 @@ data "aws_ami" "amazon_linux_2" {
 }
 
 locals {
-  AMI_ID = data.aws_ami.amazon_linux_2.id
+  AMI_ID = data.aws_ami.deep_learning_ubuntu.id
 }

@@ -5,9 +5,11 @@ resource "aws_vpc" "vpc_qwen" {
 
 locals {
   az_subnets = {
-    "us-east-2a" = "10.0.1.0/24"
-    "us-east-2b" = "10.0.2.0/24"
-    "us-east-2c" = "10.0.3.0/24"
+    "us-east-1a" = "10.0.1.0/24"
+    "us-east-1b" = "10.0.2.0/24"
+    "us-east-1c" = "10.0.3.0/24"
+    "us-east-1d" = "10.0.4.0/24"
+    "us-east-1f" = "10.0.5.0/24"
   }
 }
 

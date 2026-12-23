@@ -27,11 +27,11 @@ resource "aws_launch_template" "lt_qwen" {
   )
 
   block_device_mappings {
-    device_name = "/dev/xvda"
+    device_name = "/dev/sda1"
 
     ebs {
       volume_type           = "gp3"
-      volume_size           = 50
+      volume_size           = 75
       delete_on_termination = true
     }
   }
