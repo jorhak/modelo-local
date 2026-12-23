@@ -103,6 +103,20 @@ ssh -fN ollama-aws
 pkill -f "ssh -fN ollama-aws"
 ```
 ## Apuntar OpenCode al puerto del tunel
+# Obtener IP publica
+```bash
+curl -4 ifconfig.me
+```
+# Modificar o agregar IP permitidas para acceder por SSH
+```bash
+vi terraform.tfvars
+```
+
+```bash
+ip_available = [
+  "166.114.157.120/32",
+]
+```
 # Iniciar proyecto
 ```bash
 terraform init
